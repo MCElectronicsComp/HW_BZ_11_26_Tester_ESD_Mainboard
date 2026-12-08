@@ -197,7 +197,7 @@ AnnotateOrder=5
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
+ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
@@ -324,47 +324,47 @@ DocumentUniqueId=LAZBNNXX
 
 [Parameter1]
 Name=Title
-Value=Wpisz tekst
+Value=ESD tester - mainboard
 
 [Parameter2]
 Name=SpecificRequirements
-Value=Wpisz tekst
+Value=ESSD
 
 [Parameter3]
 Name=ShortDescriptionOfFunctionalities
-Value=Wpisz tekst
+Value=ESD
 
 [Parameter4]
 Name=Revision
-Value=Wpisz tekst
+Value=0
 
 [Parameter5]
 Name=ProjectID
-Value=Wpisz tekst
+Value=BZ/11/2026
 
 [Parameter6]
 Name=PCB_Number
-Value=Wpisz tekst
+Value=BPCB00156
 
 [Parameter7]
 Name=Overview
-Value=Wpisz tekst
+Value=ESD tester
 
 [Parameter8]
 Name=ModuleID
-Value=Wpisz tekst
+Value=BE00156
 
 [Parameter9]
 Name=Engineer
-Value=Wpisz tekst
+Value=Damian Bargieł
 
 [Parameter10]
 Name=Date
-Value=Wpisz tekst
+Value=08.12.2026
 
 [Parameter11]
 Name=ApprovedBy
-Value=Wpisz tekst
+Value=Piotr Rosenbaum
 
 [Configuration1]
 Name=Sources
