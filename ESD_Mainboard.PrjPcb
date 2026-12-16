@@ -322,6 +322,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=LAZBNNXX
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for ESD_Mainboard\Design Rule Check - ESD_Mainboard_PCB.html
+DItemRevisionGUID=
+
 [Parameter1]
 Name=ApprovedBy
 Value=Piotr Rosenbaum
